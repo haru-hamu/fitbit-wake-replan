@@ -1,0 +1,4 @@
+__pycache__/
+*.local.json
+client_secret*.json
+token.json
